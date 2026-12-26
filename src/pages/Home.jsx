@@ -5,6 +5,8 @@ import Caraousel2 from "../components/Caraousel2"
 import About from "../components/About"
 import CuratedOffers from "../components/CuratedOffers"
 import Experiences from "../components/Experiences"
+import Loyalty from "../components/Loyalty"
+import FAQ from "../components/FAQ"
 
 const Home = () => {
   return (
@@ -15,6 +17,8 @@ const Home = () => {
     <About/>
     <CuratedOffers/>
     <Experiences/>
+    <Loyalty/>
+    <FAQ/>
     <Footer/>
     </>
   )
