@@ -9,6 +9,7 @@ const About = () => {
               About The Leela
             </h2>
           </div>
+          
           <div className="flex justify-center">
             <img src="/divider-img.svg" alt="" />
           </div>
